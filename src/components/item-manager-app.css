@@ -1,0 +1,122 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 20px; /* Header alignment */
+}
+
+/* Table basic style */
+.item-table {
+  border-collapse: collapse;
+  text-align: left;
+  width: 100%;
+  max-width: 900px;
+}
+
+.item-table th,
+.item-table td {
+  border-bottom: 1px solid black;
+  padding: 12px 8px;
+  vertical-align: middle;
+}
+
+/* Header */
+#h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Form row styling (last row) */
+.form-row td {
+  background: #f6f6f6;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #333;
+}
+
+.add-btn {
+  padding: 8px 12px;
+  border: 1px solid #333;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-btn:hover {
+  background: #eee;
+}
+
+#error-message {
+  margin-top: 10px;
+  font-weight: 700;
+  color: #b00020;
+  min-height: 20px; /* keeps layout stable even if empty */
+}
+
+/* Icons */
+.icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.delete-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.cat-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.muted {
+  color: #666;
+}
+
+.mono {
+  font-variant-numeric: tabular-nums;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* 🔽 Make <select> look like PDF (single dropdown arrow) */
+select.input {
+  appearance: none;          /* standard */
+  -webkit-appearance: none;  /* Safari */
+  -moz-appearance: none;     /* Firefox */
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='black' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px 8px;
+
+  padding-right: 30px; /* space for arrow */
+}
+
+/* 🔢 Remove up/down arrows from number input (Price) */
+input[type="number"].input {
+  appearance: textfield;          /* standard */
+  -webkit-appearance: textfield;  /* Safari */
+  -moz-appearance: textfield;     /* Firefox */
+}
+
+/* Chrome / Edge spinner removal */
+input[type="number"].input::-webkit-inner-spin-button,
+input[type="number"].input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
